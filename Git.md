@@ -45,7 +45,8 @@ Other popular commands
     git stash                   # Push all working changes to a secret branch
     git stash pop               # Restore whatever was last stashed
 
-### More ###
-
-[Quick Git Setup](Git_Setup)
-
+## More ##
+[Git Install](Git_Install)
+[Git Configure (.gitconfig)](Git_Configure)
+[Git Prompt](Git_Prompt)
+[Git Aliases](Git_Aliases)
