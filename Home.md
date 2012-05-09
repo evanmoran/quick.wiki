@@ -1,5 +1,5 @@
 > Quick knowledge, wisely chosen.
-  - Evan Moran
+  \-Evan Moran
 
 ## Tenets ##
 
