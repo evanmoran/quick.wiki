@@ -1,6 +1,6 @@
 git is awesome
 
-### More Quicks ###
+### More ###
 
-[Git Setup](Git_Setup)
+[Quick Git Setup](Git_Setup)
 
