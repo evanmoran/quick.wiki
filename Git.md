@@ -46,7 +46,11 @@ Other popular commands
     git stash pop               # Restore whatever was last stashed
 
 ## More ##
+
 [Git Install](Git_Install)
+
 [Git Configure (.gitconfig)](Git_Configure)
+
 [Git Prompt](Git_Prompt)
+
 [Git Aliases](Git_Aliases)
