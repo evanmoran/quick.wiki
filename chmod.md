@@ -11,7 +11,7 @@
     1              # execute
     2              # write
     3              # execute + write 
-    4              # read              (common)
-    5              # execute + read    (common)
+    4              # read                       (common)
+    5              # execute + read             (common)
     6              # write + read 
-    7              # all               (common)
+    7              # all                        (common)
