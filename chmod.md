@@ -5,7 +5,7 @@
     chmod 644 <file>           # User gets read/write, Group and User get read
 
     chmod -r u+rX <file>       # Recursively give User read on everything, executable on directories
-                               # Executable on directories allows people to cd, ls in them
+                               # Executable on directories allows people to cd into them
 ### Key
 
 Numbers
