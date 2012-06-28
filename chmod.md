@@ -9,6 +9,7 @@
 ### Key
 
 Numbers
+
     1                          # execute
     2                          # write
     3                          # execute + write 
@@ -16,7 +17,9 @@ Numbers
     5                          # execute + read             (common)
     6                          # write + read 
     7                          # all                        (common)
+
 Types
+
     u                          # User
     g                          # Group
     o                          # Other
