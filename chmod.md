@@ -27,3 +27,4 @@ Types
 ### More Examples
 
     chmod u+rw <file>          # User read and write
+    chmod u=rw,go= <file>      # For a happy OpenSSH key!
