@@ -1,11 +1,11 @@
 ### Common
 
-    chmod 777 <file>           # All permissions for everyone
-    chmod 755 <file>           # 
     chmod 644 <file>           # User gets read/write, Group and User get read
+    chmod 755 <file>           # User gets read/write/execute. Others get read/execute
+    
+    chmod -R u+rX <directory>  # Recursively give User read on everything, execute on directories
+                               # (Note: Execute on directories allows people to cd into them)
 
-    chmod -r u+rX <file>       # Recursively give User read on everything, executable on directories
-                               # (Note: Executable on directories allows people to cd into them)
 ### Key
 
 Numbers
