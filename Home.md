@@ -6,7 +6,7 @@
 1. Teach your workflow
 2. Be brief and insightful
 3. Write for smart [noobs](http://en.wikipedia.org/wiki/Noob)
-4. Prefer code snippets
+4. Prefer code snippets over paragraphs
 
 ## Install ##
 
