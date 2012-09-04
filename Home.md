@@ -1,4 +1,4 @@
-> Quick knowledge, wisely chosen.
+> Quick practical knowledge.
   \-Evan Moran
 
 ## Tenets ##
