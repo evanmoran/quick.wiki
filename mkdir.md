@@ -1,5 +1,5 @@
 
+### mkdir
 
-### Snippets
-
-    mkdir -p /annoyingly/long/and/outrageous/directory/path/    # Create full path at once
+    mkdir name                        # Create directory by name
+    mkdir -p /long/directory/path/    # Create full path at once
