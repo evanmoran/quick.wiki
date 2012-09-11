@@ -2,12 +2,26 @@ Change access control of the file or directory.
 
 ### Common
 
-    chmod 600 <file>           # .ssh files. User gets r/w
-    chmod 700 <directory>      # .ssh directory for aws. User gets r/w/x. 
-    chmod 644 <file>           # User gets read/write, Group and User get read
-    chmod 755 <file>           # User gets read/write/execute. Others get read/execute
-    chmod -R u+rX <directory>  # Recursively give User read on everything, execute on directories
-                               # (Note: Execute on directories allows people to cd into them)
+Readable by anyone. Writable only by user
+
+    chmod 644 <file>           # User:r/w, Group: r, Other: r
+
+Readable and executable by anyone. Writable only by user.
+ 
+    chmod 755 <file>           # User: r/w/x, Group: r/x, Other: r/x
+
+SSH File Permission: Only the user can read and write
+
+    chmod 600 <file>           # User: r/w
+
+SSH Directory Permission. Only the user can read/write/execute
+
+    chmod 700 <directory>      # User: r/w/x
+
+Add r/x to directories recursively. `cd` does not work on directories unless they have r/x, so this
+is used to quickly make a directory structure navigable. 
+
+    chmod -R u+rX <directory>  # Recursively give: User: r/x
 
 ### Key
 
@@ -29,5 +43,5 @@ Types
 
 ### More Examples
 
-    chmod u+rw <file>          # User read and write
-    chmod u=rw,go= <file>      # For a happy OpenSSH key!
+    chmod u+rw <file>          # User read and write (chmod 
+    chmod u=rw,go= <file>      # For a happy OpenSSH key! (chmod 600)
