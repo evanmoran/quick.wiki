@@ -14,4 +14,4 @@
 
 ## More Quicks ##
 
-[Quick Markdown](Markdown)
+[Quick Markdown](markdown)
