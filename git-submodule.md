@@ -1,4 +1,3 @@
-
 Update all submodules in this repo
 
     git submodule update --init --recursive
