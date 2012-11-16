@@ -47,10 +47,4 @@ Other popular commands
 
 ## More ##
 
-[Git Install](git:install)
-
-[Git Configure (.gitconfig)](./git:config)
-
-[Git Prompt](git:prompt)
-
-[Git Aliases](git:aliases)
+[.gitconfig](./git:config)
