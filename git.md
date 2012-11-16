@@ -49,7 +49,7 @@ Other popular commands
 
 [Git Install](git:install)
 
-[Git Configure (.gitconfig)](git:config)
+[Git Configure (.gitconfig)](/git:config)
 
 [Git Prompt](git:prompt)
 
