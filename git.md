@@ -47,10 +47,10 @@ Other popular commands
 
 ## More ##
 
-[Git Install](Git_Install)
+[Git Install](git:install)
 
-[Git Configure (.gitconfig)](Git_Configure)
+[Git Configure (.gitconfig)](git:config)
 
-[Git Prompt](Git_Prompt)
+[Git Prompt](git:prompt)
 
-[Git Aliases](Git_Aliases)
+[Git Aliases](git:aliases)
