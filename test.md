@@ -1,5 +1,4 @@
 Code
 
     foo
-
 test
