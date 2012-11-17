@@ -14,4 +14,4 @@
 
 ## More Quicks ##
 
-[Quick Markdown](markdown)
+[Quick Markdown](./markdown)
