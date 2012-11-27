@@ -1,6 +1,7 @@
 Navigation shortcuts:
 
     Quick open:               Shift + Cmd + o 
+    Jump to next error:       Cmd + '
 
 Panel shortcuts:
 
