@@ -6,6 +6,7 @@ Navigation shortcuts:
 Panel shortcuts:
 
     Debug panel:              Shift + Cmd + y
+    Navigation panel:         Cmd + 0
 
 Mouse shortcuts:
 
