@@ -5,17 +5,19 @@ Navigation shortcuts:
 
 Panel shortcuts:
 
-    Debug panel:              Shift + Cmd + y
-    Navigation panel:         Cmd + 0
+    Toggle Debug panel:       Shift + Cmd + y
+    Toggle Navigation panel:  Cmd + 0
+    Open Assistent panel:     Cmd + Option + Enter 
+    Close Assistent panel:    Cmd + Enter
 
 Mouse shortcuts:
 
     Go to definition:         Cmd + Click
-    Help:                     Opt + DoubleClick
+    Help:                     Option + DoubleClick
 
 Selection shortcuts:
 
-    Help:                     Ctrl + Opt + Cmd + ?
+    Help:                     Ctrl + Option + Cmd + ?
 
 Text editing shortcuts:
 
