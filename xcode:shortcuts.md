@@ -1,8 +1,9 @@
-
 Navigation shortcuts:
+
     Quick open:               Shift + Cmd + o 
 
 Panel shortcuts:
+
     Debug panel:              Shift + Cmd + y
 
 Mouse shortcuts:
