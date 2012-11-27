@@ -21,3 +21,7 @@ Text editing shortcuts:
 
     Indent:                   Cmd + ]
     Un-Indent:                Cmd + [
+
+Debugging shortcuts:
+
+    Clear console:            Cmd + k
