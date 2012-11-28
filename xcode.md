@@ -29,3 +29,4 @@ Text editing:
 Debugging:
 
     Clear console:                Cmd + k
+    Toggle all breakpoints        Cmd + y
