@@ -1,29 +1,30 @@
-Navigation shortcuts:
+Navigation:
 
     Quick open:               Shift + Cmd + o 
     Jump to next error:       Cmd + '
+    Switch between .h/.m      Ctrl + Cmd + ,
 
-Panel shortcuts:
+Panels:
 
     Toggle Debug panel:       Shift + Cmd + y
     Toggle Navigation panel:  Cmd + 0
     Open Assistent panel:     Cmd + Option + Enter 
     Close Assistent panel:    Cmd + Enter
 
-Mouse shortcuts:
+Mouse:
 
     Go to definition:         Cmd + Click
     Help:                     Option + DoubleClick
 
-Selection shortcuts:
+Selection:
 
     Help:                     Ctrl + Option + Cmd + ?
 
-Text editing shortcuts:
+Text editing:
 
     Indent:                   Cmd + ]
     Un-Indent:                Cmd + [
 
-Debugging shortcuts:
+Debugging:
 
     Clear console:            Cmd + k
