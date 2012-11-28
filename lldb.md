@@ -4,7 +4,7 @@ Navigation:
     c                    Continue to next breakpoint      (alias: continue)
     s                    Step into                        (alias: step)
     n                    Step over                        (alias: next)
-    finish               Step out                         (alias: finish)
+    fin                  Step out                         (alias: finish)
     (return)             Pressing return repeats last command
 
 Breakpoints:
