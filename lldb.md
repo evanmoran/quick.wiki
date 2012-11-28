@@ -5,6 +5,7 @@ Navigation:
     s                    Step into                        (alias: step)
     n                    Step over                        (alias: next)
     finish               Step out                         (alias: finish)
+    (return)             Pressing return repeats last command
 
 Breakpoints:
 
