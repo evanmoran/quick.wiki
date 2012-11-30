@@ -8,7 +8,7 @@ Navigation:
 Building:
 
     Build and run                      Cmd + r
-    Clean                              Cmd + Shift + k
+    Clean                              Shift + Cmd + k
 
 Panels:
 
