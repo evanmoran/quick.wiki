@@ -5,6 +5,11 @@ Navigation:
     Switch between .h/.m               Ctrl + Cmd + ,
     Jump to file definitions           Ctrl + 6
 
+Building:
+
+    Build and run                      Cmd + r
+    Clean                              Cmd + Shift + k
+
 Panels:
 
     Toggle Debug panel:                Shift + Cmd + y
