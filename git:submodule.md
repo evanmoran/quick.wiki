@@ -8,5 +8,6 @@ Add a submodule
 
 Interesting Git aliases
 
-    grab = fetch -p --recurse-submodules=yes
-    sup = submodule update --init --recursive
+    [alias]
+      grab = fetch -p --recurse-submodules=yes
+      sup = submodule update --init --recursive
