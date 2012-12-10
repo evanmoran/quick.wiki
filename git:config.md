@@ -11,7 +11,17 @@ Add color:
     [color]
       ui = auto
 
+Editor:
+
+    [core]
+	editor = sub -w
+
 Improved log:
 
     [alias]
-      log2 = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
+      lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
+
+Update submodules recursively:
+
+    [alias]
+      sup = !git submodule update --init --recursive
