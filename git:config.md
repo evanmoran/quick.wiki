@@ -14,7 +14,7 @@ Add color:
 Editor:
 
     [core]
-	editor = sub -w
+      editor = sub -w
 
 Improved log:
 
