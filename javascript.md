@@ -1,4 +1,11 @@
-Basic Types:
+Debugging 
+
+    console.log('a', 'b', ...);                // Output arguments to console
+    console.error('a', 'b', ...);              // Output error to console 
+    alert(value);                              // Output to popup window
+    debugger;                                  // Cause the debugger to break on this line
+
+Types:
 
     var numberValue = 5;
     var stringValue = "hi";                   
@@ -10,8 +17,9 @@ Arrays:
     var arrayValue = [1,2,3];
     array.length;                              // => 3
     array[0];                                  // => 1
-    arrayValue.shift();                        // => 1
-    arrayValue.concat([4,5]);                  // => [2,3,4,5]
+    arrayValue.shift();                        // => 1 (removes first element)
+    arrayValue.push(4);                        // => [2,3,4]
+    arrayValue.concat([5,6]);                  // => [2,3,4,5,6]
 
 Functions:
 
@@ -25,13 +33,11 @@ Functions:
     };
     assignedFunction()                            // => 5
 
-Literal Objects:
+Objects:
 
-    function sumOfTwoNumbers(a,b){
-      return a+b;
-    }
+    var obj = {name:'Evan', 'hair color': 'brown'};  // => {name:'Evan', age: 25} 
+    obj.name                                         // => 'Evan'
+    obj.age = 30                                     // => 30 (assignment can add keys)
+    obj['hair color'] = 'red'                        // => 'red' (assign keys with spaces) 
 
-Debugging 
 
-    console.log('a');         // Output to console
-    alert(value);
