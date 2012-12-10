@@ -1,9 +1,9 @@
-
 Information:
 
     git status                       # State of files in your branch
     git branch                       # List branches
     git log                          # List commits
+    git show [commit]                # Show changes for a specific commit (default: HEAD)
 
 Syncing:
 
@@ -18,6 +18,7 @@ Commiting:
     git add <file>                   # Add <file> from working changes to staged changes
     git add .                        # Add all working changes to staged changes
     git reset HEAD <file>            # Un-Add <file> from stage changes 
+    git rm                           # Remove file from git
     git commit                       # Commit all staged files (will open editor message)
     git commit -m "<message>"        # Commit all staged files with <message>
     git checkout <file>              # Revert <file> back to its original state (warning: can loose work)
@@ -31,7 +32,5 @@ Branches
 
 Other popular commands
 
-    git rm                      # Remove file from git
-    git show <commit>           # Show changes for a specific commit
     git stash                   # Push all working changes to a secret branch
     git stash pop               # Restore whatever was last stashed
