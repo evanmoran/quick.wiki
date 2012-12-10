@@ -1,16 +1,3 @@
-Setup with Clone:
-
-    git clone <git_repro_address>    # Initialize repro (must already exist)
-
-Setup manually:
-
-    git config --global user.name <name>
-    git config --global user.email <email>
-    git init
-    touch README.md
-    git add .
-    git commit -m 'Initial commit'
-    git remote add origin https://github.com/<username>/<project>.git
 
 Information:
 
