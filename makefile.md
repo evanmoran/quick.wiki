@@ -11,7 +11,7 @@ Variables and Rules:
     	<command2>
     	...
 
-Automatic variables
+Automatic variables:
 
     $@        Target full path
     $(@D)     Target directory
