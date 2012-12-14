@@ -1,6 +1,6 @@
 The file `make` uses to define its build rules.
 
-A simple rule has targets, dependencies, and commands:
+Variables and Rules:
 
     # Variables use '='. By convention these are ALL_CAPS
     VARIABLE=string of characters 
