@@ -1,4 +1,6 @@
 
-    ls -a       # Show all including hidden
-    ls -1       # Separate lines
-    ls -R       # Recursive
+Important Options:
+
+    -a       # Show all including hidden
+    -1       # Separate lines
+    -R       # Recursive
