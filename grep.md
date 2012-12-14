@@ -13,6 +13,6 @@ Search for regexp recursively and show three lines before and after
 
     grep -r -C 3 'regexp' *
 
-For searching through source code `ack` is better
-
-    quick ack
+Related
+-------
+* [quick ack](ack) - better search through source code
