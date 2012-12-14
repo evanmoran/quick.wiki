@@ -5,7 +5,8 @@ Important Options
     -C <int>     Show <int> number of lines before and after match
     -c           Count matches per file
 
-Related:
+Related
+-------
 
 * [quick regexp](regexp)
 
