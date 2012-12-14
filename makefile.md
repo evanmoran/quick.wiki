@@ -2,12 +2,14 @@ The file `make` uses to define its build rules.
 
 A simple rule has targets, dependencies, and commands:
 
-    <targets>: <dependencies>
+    # Variables use '='. By convention these are ALL_CAPS
+    VARIABLE=string of characters 
+
+    # Rules use ':'. Notice one tab indention (spaces don't work)
+    <targets>: <dependencies>          
     	<command1>
     	<command2>
     	...
-
-Note: Makefiles **require** a single tab for indention.
 
 Example: Create the following files.
 
