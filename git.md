@@ -4,8 +4,7 @@ Information:
     git branch                       # List branches
     git log                          # List commits
     git show [commit]                # Show changes for a specific commit (default: HEAD)
-    git remote -v                    # Show remote repositories with url info
-
+    
 Syncing:
 
     git fetch                        # Get changes but don't merge them (first half of pull)
@@ -17,21 +16,27 @@ Syncing:
 Commiting: 
 
     git add <file>                   # Add <file> from working changes to staged changes
-    git add .                        # Add all working changes to staged changes
+    git add .                        # Add all working additions/modifications to staged changes
     git reset HEAD <file>            # Un-Add <file> from stage changes 
     git rm                           # Remove file from git
     git commit                       # Commit all staged files (will open editor message)
     git commit -m "<message>"        # Commit all staged files with <message>
     git checkout <file>              # Revert <file> back to its original state (warning: can loose work)
 
-Branches
+Branches:
 
     git checkout <branch>            # Change branch
-    git checkout -b <branch>         # Create branch
+    git checkout -b <branch>         # Create branch and change to it
     git branch -d <branch>           # Delete local branch
     git push origin -d <branch>      # Delete remote branch
 
-Other popular commands
+Other Popular Commands:
 
-    git stash                   # Push all working changes to a secret branch
-    git stash pop               # Restore whatever was last stashed
+    git stash                        # Push all working changes to a secret branch
+    git stash pop                    # Restore whatever was last stashed
+    git add -A                       # Add all working additions/modifications/deletions to staged
+
+Other Information:
+
+    git remote -v                    # Show remote repositories with url info
+    git branch -rv                   # Show branches with most recent commit
