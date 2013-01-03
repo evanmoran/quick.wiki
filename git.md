@@ -4,6 +4,7 @@ Information:
     git branch                       # List branches
     git log                          # List commits
     git show [commit]                # Show changes for a specific commit (default: HEAD)
+    git remote -v                    # Show remote repositories with url info
 
 Syncing:
 
