@@ -35,6 +35,7 @@ Other Popular Commands:
     git stash                        # Push all working changes to a secret branch
     git stash pop                    # Restore whatever was last stashed
     git add -A                       # Add all working additions/modifications/deletions to staged
+    git clean -fxd                   # Removing untracked files and directories (force, ignore gitignore)
 
 Other Information:
 
