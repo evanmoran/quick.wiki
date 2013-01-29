@@ -29,4 +29,4 @@ Improved cleaning:
 Update submodules recursively:
 
     [alias]
-      sup = !git submodule update --init --recursive
+      sup = submodule update --init --recursive
