@@ -28,7 +28,7 @@ Branches:
     git checkout <branch>            # Change branch
     git checkout -b <branch>         # Create branch and change to it
     git branch -d <branch>           # Delete local branch
-    git push origin -d <branch>      # Delete remote branch
+    git push origin --delete <branch># Delete remote branch
 
 Other Popular Commands:
 
