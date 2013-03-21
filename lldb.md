@@ -15,8 +15,7 @@ Breakpoints:
     br del               Delete all breakpoints            (alias: breakpoint delete)
 
     br s -S count        Breakpoint on objective c selectors named `count`
-    br -[NSString stringWithFormat]
-                         Breakpoint on objective c function
+    br -[NSString stringWithFormat]   Breakpoint on objective c function
 
 Printing: 
 
