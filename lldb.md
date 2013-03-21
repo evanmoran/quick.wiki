@@ -17,7 +17,7 @@ Breakpoints:
 Printing: 
 
     p name               Print 'name' variable
-    po name              Print 'name' object (XCode only?)
+    po name              Print 'name' object               (XCode only)
 
 Stack: 
 
