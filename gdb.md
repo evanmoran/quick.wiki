@@ -3,6 +3,7 @@ Navigation:
     c                    Continue 
     n                    Next line (Step over)
     s                    Step into
+    jump *$pc+8          Jump current program counter 8 bytes forward 
 
 Breakpoints:
 
