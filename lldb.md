@@ -1,7 +1,7 @@
 Navigation:
 
     r                    Run process                      (alias: run)
-    c                    Continue to next breakpoint      (alias: continue)
+    c                    Continue                         (alias: continue)
     s                    Step into                        (alias: step)
     n                    Step over                        (alias: next)
     fin                  Step out                         (alias: finish)
@@ -14,10 +14,15 @@ Breakpoints:
     br del 1             Delete breakpoint 1               (alias: breakpoint delete 1)
     br del               Delete all breakpoints            (alias: breakpoint delete)
 
+    br s -S count        Breakpoint on objective c selectors named `count`
+    br -[NSString stringWithFormat]
+                         Breakpoint on objective c function
+
 Printing: 
 
     p name               Print 'name' variable
     po name              Print 'name' object               (XCode only)
+    register read        Print registers for current thread
 
 Stack: 
 
