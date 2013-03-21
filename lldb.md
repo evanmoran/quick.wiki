@@ -1,27 +1,28 @@
 Navigation:
 
-    r                    Run process                      (alias: run)
-    c                    Continue                         (alias: continue)
-    s                    Step into                        (alias: step)
-    n                    Step over                        (alias: next)
-    fin                  Step out                         (alias: finish)
-    (return)             Pressing return repeats last command
+    r                         Run process                  (alias: run)
+    c                         Continue                     (alias: continue)
+    s                         Step into                    (alias: step)
+    n                         Step over                    (alias: next)
+    fin                       Step out                     (alias: finish)
+    register write pc `$pc+8` Jump current program counter 8 bytes forward
+    (return)                  Pressing return repeats last command
 
 Breakpoints:
 
-    b main               Set breakpoint on functions named 'main'
-    br l                 List all breakpoints              (alias: breakpoint list)
-    br del 1             Delete breakpoint 1               (alias: breakpoint delete 1)
-    br del               Delete all breakpoints            (alias: breakpoint delete)
+    b main                    Set breakpoint on functions named 'main'
+    br l                      List all breakpoints         (alias: breakpoint list)
+    br del 1                  Delete breakpoint 1          (alias: breakpoint delete 1)
+    br del                    Delete all breakpoints       (alias: breakpoint delete)
 
-    br s -S count        Breakpoint on objective c selectors named `count`
+    br s -S count                     Breakpoint on objective c selectors named `count`
     br -[NSString stringWithFormat]   Breakpoint on objective c function
 
 Printing: 
 
-    p name               Print 'name' variable
-    po name              Print 'name' object               (XCode only)
-    register read        Print registers for current thread
+    p name                    Print 'name' variable
+    po name                   Print 'name' object          (XCode only)
+    register read             Print registers for current thread
 
 Stack: 
 
