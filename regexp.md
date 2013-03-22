@@ -4,9 +4,6 @@ Examples
     /abc$/              Match string that ends with 'abc'
     /(['"])\w+\1/       Match word surrounded by quotes of the same type
 
-    ???                 Email address
-    ???                 Phone number
-
 Special Characters 
 
     ^                 Beginning
