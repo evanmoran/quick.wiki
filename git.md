@@ -3,14 +3,14 @@ Information:
     git status                       # State of files in your branch
     git branch                       # List branches
     git log                          # List commits
-    git show [commit]                # Show changes for a specific commit (default: HEAD)
+    git show <commit>                # Show changes for a specific commit (default: HEAD)
     
 Syncing:
 
     git fetch                        # Get changes but don't merge them (first half of pull)
-    git pull [repo]                  # Pull changes from repro (default: origin)
-    git pull --rebase [repo]         # Pull and rebase from repro (default: origin)
-    git push [repo]                  # Push changes to repo (default: origin)
+    git pull <repo>                  # Pull changes from repro (default: origin)
+    git pull --rebase <repo>         # Pull and rebase from repro (default: origin)
+    git push <repo>                  # Push changes to repo (default: origin)
     git merge <branch>               # Merge from a branch to current branch
 
 Commiting: 
