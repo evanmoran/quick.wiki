@@ -35,10 +35,6 @@ db.collection.find( \<query\>, \<projection\> )
       { name: true }
     );
 
-### Find
-
-For more information on specifying the \<projection\>, see Result Projections.
-
 db.\<collection\>.find(\<query\>).sort( \<sort order\> );
 
     // Find all users sorted in ascending order by name
