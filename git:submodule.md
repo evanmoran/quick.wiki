@@ -4,7 +4,7 @@ Update all submodules in this repo
 
 Add a submodule 
 
-    git submodule add git://github.com/evanmoran/.files.git <name_in_your_repo>
+    git submodule add <repro_to_add> <name_in_your_repo>
 
 Interesting Git aliases
 
