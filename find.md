@@ -1,3 +1,3 @@
-Find file with <name>
+Find file from current directory that contains <string>
 
-    find . -name <name> 
+    find . -name string_to_match
