@@ -18,7 +18,12 @@ Special Characters
     \w, \W            Word character, NOT word character. Same as: [a-zA-Z0-9]
     \d, \D            Digit character, NOT digit character. Same as: [0-9]
     \1, \2, ...       Match previous matches in the expression 
-    ()                Match and remember part of the string. Reffered to as \1 \2 etc
+    ()                Match and remember part of the string. Referred to as \1 \2 etc
     (aa|bb)           Match 'aa' or 'bb'
     [ab]              Match the character a or b
     [^ab]             Match any character except a or b
+    a(?:b)            Match an a followed by b
+    a(?=b)            Match an a follow by b (capturing b)
+    a(?!b)            Match an a not followed by b
+    a(?!=b)           Match an a not followed by b (capturing b)
+   
