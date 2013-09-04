@@ -13,4 +13,6 @@ IMPORTANT: The final slash in paths really matter:
 * Dest slashed (`dest/`) -- Sync to inside `dest/...`
 * Dest not slashed (`dest`) -- Sync to folder `dest/`
 
+For example:
+
      rsync -a src/ dest/      # Copy data to new folder name
