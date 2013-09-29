@@ -3,8 +3,8 @@ It is _very_ common to configure your `~/.gitconfig` file. Here are the essentia
 Personal info:
 
     [user]
-      name = Your Name
-      email = you@example.com
+      name = Francisco
+      email = franlucas@gmail.com
 
 Add color:
 
