@@ -1,3 +1,3 @@
-Get first <count> lines
+Get first 5 lines
 
-    head -n <count>
+    head -n 5 <file>
