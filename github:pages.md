@@ -8,7 +8,7 @@ Create gh-pages branch with placeholder index.html
     git commit -a -m "Initial commit"
     git push origin gh-pages
  
-Create submodule to gh-branch called `www`
+Create submodule to gh-branch called `www` (choose your username/project below)
 
     git checkout master
     git submodule add -b gh-pages git@github.com:username/project.git www
