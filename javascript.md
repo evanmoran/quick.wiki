@@ -9,7 +9,8 @@ Types:
 
     var numberValue = 5;
     var stringValue = "hi";                   
-    var regexpValue = /.*/;                    // matches all strings
+    var regexpValue = /ab+/ig;  
+    var regexpValue2 = new RegExp("ab+", "i", "g");                    
     var dateValue = new DateTime(2000,0,1);    // January 1st, 2000
 
 Arrays:
@@ -20,6 +21,20 @@ Arrays:
     arrayValue.shift();                        // => 1 (removes first element)
     arrayValue.push(4);                        // => [2,3,4]
     arrayValue.concat([5,6]);                  // => [2,3,4,5,6]
+
+For Loop (over Arrays):
+
+    var array = ["one","two","three"];
+    for (var i = 0; i < array.length; i++) {
+      var item = array[i];  
+    }
+
+For-In Loop (over Objects):
+
+    var obj = {name:"Evan", "hair color":"red", strength:9001};
+    for (var key in obj) {
+      var value = obj[key]; 
+    }
 
 Functions:
 
@@ -33,11 +48,34 @@ Functions:
     };
     assignedFunction()                            // => 5
 
-Objects:
+Object Literals:
 
-    var obj = {name:'Evan', 'hair color': 'brown'};  // => {name:'Evan', age: 25} 
-    obj.name                                         // => 'Evan'
-    obj.age = 30                                     // => 30 (assignment can add keys)
-    obj['hair color'] = 'red'                        // => 'red' (assign keys with spaces) 
+    var obj = {name:"Evan", "hair color": "brown"};   
+    obj.name = "Brian";                           // access with dot notation             
+    obj.age = 30;                                 // assignment can add keys
+    delete obj.name                               // `delete` keyword deletes
+    obj['hair color'] = 'red'                     // square bracket to access keys with spaces
 
+Object Prototypes:
 
+    function Rectangle(width, height){
+      this.width = width;
+      this.height = height;
+      this.area = function(){
+        return this.width * this.height;
+      }
+    }
+
+    var rect = new Rectangle(5,6);
+    rect.width                                     // => 5
+    rect.height = 10;                              // => 10
+    rect.area();                                   // => 50
+ 
+Object Prototype Extension:
+
+    Rectangle.prototype.circumference = function(){
+      return this.width*2 + this.height*2;
+    }
+
+    var rect = new Rectangle(5,6);
+    rect.circumference()                           // => 22
