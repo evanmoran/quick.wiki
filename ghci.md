@@ -11,4 +11,4 @@ To do multi-line input manually (whitespace matters):
 
 To assume multi-line input (whitespace matters):
 
-    Prelude> :set +m
+    :set +m
