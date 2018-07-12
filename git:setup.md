@@ -19,3 +19,10 @@ Setup manually:
     git add .
     git commit -m 'Initial commit'
     git remote add origin https://github.com/<username>/<project>.git
+
+Fetch from upstream of origin
+
+    git remote add upstream git://github.com/your/path.git
+    git fetch upstream
+    git rebase upstream/master
+
