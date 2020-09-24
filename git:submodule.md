@@ -8,10 +8,9 @@ Add a submodule
 
 Remove a submodule (git 1.8)
 
-    git submodule deinit <name>
-    git rm <name>
-    git commit-m "Removed submodule "
-    rm -rf .git/modules/<name>
+    git submodule deinit -f path/to/submodule
+    rm -rf .git/modules/path/to/submodule
+    git rm -f path/to/submodule
 
 Remove a submodule (< git 1.8)
 
