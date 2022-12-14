@@ -21,12 +21,14 @@
 
 
 
-## Model Example
+## Example
 
-    class Model: ObservableObject {
-       @State var state: String
-       @Binding var binded: String
-       @Published var published: String
+    class MyView: View {
+       @State var state: String        
+       @Binding var binded: String 
+       @StateObject var model: Model = Model()
+
+
        init() {
            // State
            let getState = state                              // String (same as $state.wrappedValue)
@@ -41,10 +43,35 @@
            let getBinded = binded                            // String (same as $binded.wrappedValue)
            let dollarBindedWrapped = $binded.wrappedValue    // String
            
+           // Model
+           let getModel = model                                        // Model
+           let dollarModel = $model                                    // ObservedObject<Model>.Wrapper
+           let underscoreModel = _model                                // StateObject<Model>
+           let getModelPublished = model.published                     // String
+           let getModelDollarPublished = model.$published              // Published<String>.Publisher
+           let dollarModelPublished = $model.published                 // Binding<String>
+           // let dollarModelUnderscorePublished = $model._published   // private / inaccessible 
+           // let dollarModelDollarPublished = $model.$published       // Binding<Published<String>.Publisher> (do not use?)
+       }
+    }
+    class Model: ObservableObject {
+       
+       @Published var published: String
+       private var cancelSet = Set<AnyCancellable>()
+
+       init() {
            // Published
            let dollarPublished = $published                  // Published<String>.Publisher
            let underscorePublished = _published              // Published<String>
            let getPublished = published                      // String
+
+           // Debounce model
+           self.$published
+                .debounce(for: .seconds(2), scheduler: RunLoop.main)
+                .sink { [weak self] (newValue) in
+                    print("Debounce published value to newValue: \(newValue)")
+                }
+                .store(in: &cancelSet)
        }
     }
       
