@@ -21,10 +21,25 @@
 
 
 
-
-## @Published Example
+## Model Example
 
     class Model: ObservableObject {
+       @Binding var binded: String
+       @Published var published: String
+       init() {
+           // Binded
+           let dollarBinded = $binded                        // Binding<String>
+           let underscoreBinded = _binded                    // Binding<String>
+           let getBinded = binded                            // String (same as $binded.wrappedValue)
+           let dollarBindedWrapped = $binded.wrappedValue    // String
+           
+           // Published
+           let dollarPublished = $published                  // Published<String>.Publisher
+           let underscorePublished = _published              // Published<String>
+           let getPublished = published                      // String
+       }
+    }
+      
 
     
 
