@@ -24,9 +24,16 @@
 ## Model Example
 
     class Model: ObservableObject {
+       @State var state: String
        @Binding var binded: String
        @Published var published: String
        init() {
+           // State
+           let getState = state                              // String (same as $state.wrappedValue)
+           let dollarState = $state                          // Binding<String>
+           let underscoreState = _state                      // State<String>
+           let dollarStateWrapped = $state.wrappedValue      // String
+           let dollarStateProjected = $state.projectedValue  // Binding<String>
            // Binded
            let dollarBinded = $binded                        // Binding<String>
            let underscoreBinded = _binded                    // Binding<String>
