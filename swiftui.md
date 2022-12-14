@@ -34,6 +34,7 @@
            let underscoreState = _state                      // State<String>
            let dollarStateWrapped = $state.wrappedValue      // String
            let dollarStateProjected = $state.projectedValue  // Binding<String>
+
            // Binded
            let dollarBinded = $binded                        // Binding<String>
            let underscoreBinded = _binded                    // Binding<String>
